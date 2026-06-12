@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Grande Sorriso - Eventos Inesquecíveis</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Quicksand:wght@500;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Quicksand:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f3f3f4",
+                        "on-primary-container": "#705e00",
+                        "surface-tint": "#705d00",
+                        "surface-container-highest": "#e2e2e2",
+                        "secondary-container": "#659dfe",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#f9f9f9",
+                        "on-surface": "#1a1c1c",
+                        "tertiary-fixed": "#ffdad7",
+                        "inverse-surface": "#2f3131",
+                        "error": "#ba1a1a",
+                        "surface-container": "#eeeeee",
+                        "inverse-primary": "#e9c400",
+                        "on-primary": "#ffffff",
+                        "outline": "#7e775f",
+                        "on-secondary-container": "#003370",
+                        "on-primary-fixed-variant": "#544600",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed": "#001a40",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#f0f1f1",
+                        "primary-fixed": "#ffe16d",
+                        "surface-container-high": "#e8e8e8",
+                        "secondary": "#115cb9",
+                        "tertiary-fixed-dim": "#ffb3ae",
+                        "tertiary": "#ba1724",
+                        "on-background": "#1a1c1c",
+                        "outline-variant": "#d0c6ab",
+                        "primary-fixed-dim": "#e9c400",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#4d4732",
+                        "error-container": "#ffdad6",
+                        "surface": "#f9f9f9",
+                        "primary-container": "#ffd700",
+                        "secondary-fixed": "#d7e2ff",
+                        "secondary-fixed-dim": "#acc7ff",
+                        "primary": "#705d00",
+                        "on-tertiary-fixed": "#410004",
+                        "on-tertiary-container": "#bb1824",
+                        "on-secondary-fixed-variant": "#004491",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#930014",
+                        "surface-dim": "#dadada",
+                        "tertiary-container": "#ffceca",
+                        "on-primary-fixed": "#221b00",
+                        "background": "#f9f9f9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "60px",
+                        "stack-md": "16px",
+                        "container-max": "1280px",
+                        "stack-lg": "32px",
+                        "section-gap": "120px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "stack-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Quicksand"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "headline-md-mobile": ["Montserrat"],
+                        "title-sm": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "body-lg": ["Quicksand"],
+                        "body-md": ["Quicksand"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["14px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "1.1", "fontWeight": "800"}],
+                        "headline-md-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "title-sm": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .bounce-in {
+            animation: bounce-in 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+        }
+        @keyframes bounce-in {
+            0% { transform: scale(0.9); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .parallax-bg {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-xl border-b border-white/20 shadow-[0_8px_32px_0_rgba(0,86,179,0.08)]">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<a class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary tracking-tight" href="#">Grande Sorriso</a>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-primary font-bold border-b-2 border-primary font-title-sm text-title-sm" href="#home">Home</a>
+<a class="text-on-surface hover:text-primary transition-colors font-title-sm text-title-sm" href="#servicos">Serviços</a>
+<a class="text-on-surface hover:text-primary transition-colors font-title-sm text-title-sm" href="#galeria">Galeria</a>
+<a class="text-on-surface hover:text-primary transition-colors font-title-sm text-title-sm" href="#sobre">Sobre</a>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-bold hover:scale-105 active:scale-95 transition-all shadow-lg">WhatsApp</button>
+</div>
+<button class="md:hidden p-2 text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center pt-24 overflow-hidden" id="home">
+<div class="absolute inset-0 z-0">
+<img alt="" class="w-full h-full object-cover parallax-bg" data-alt="A premium commercial photograph of a colorful giant inflatable castle slide in a lush green park under a bright blue sky. The scene is high-key and vibrant with soft morning light, emphasizing the glossy texture of the inflatable. Children are playing happily in the background, creating a mood of pure joy and professional event planning excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDclHKbqiW-5NGi4AeABwkLMlwL4hp_BO0RZzyjJ3BLSSNFSrcky4t8PwE822xtR1ntmzT3w1pjDE7U4AkHis3SoUQSPxoQdzUj2m0AF2iN4ULQ-z0BA87tmh8LLsjTSB1N49q_aj-_CO7rJdI6a54fuNSkiutr7moSjti5Rdfz_RiUOmWXQ9Vr6erZAdT1PFUlbPqjoxdjVdlprutgPZ9_FvmThab1D4B42Fqk-64gJGXTgx4-I552e-IRS4ehIPH43gXwjABAmKw"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background/90 via-background/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full">
+<div class="max-w-2xl space-y-stack-lg bounce-in">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface tracking-tight">
+                    Transformamos eventos em <span class="text-primary">momentos inesquecíveis</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    Brinquedos infláveis, recreação infantil e animação para festas, escolas, empresas e condomínios.
+                </p>
+<div class="flex flex-wrap gap-gutter">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-label-bold text-lg hover:scale-105 active:scale-95 transition-all shadow-xl shadow-primary-container/40">
+                        Solicitar Orçamento
+                    </button>
+<button class="glass-card text-on-surface px-10 py-4 rounded-full font-label-bold text-lg hover:bg-white/40 transition-all border border-white/50">
+                        Ver Brinquedos
+                    </button>
+</div>
+</div>
+</div>
+</header>
+<!-- Stats Section -->
+<section class="py-stack-lg relative z-20 -mt-16">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-2xl">
+<div class="text-center reveal">
+<div class="text-primary font-display-lg text-display-lg-mobile md:text-display-lg font-bold">+1000</div>
+<div class="font-label-bold text-on-surface-variant uppercase tracking-wider">Eventos</div>
+</div>
+<div class="text-center reveal">
+<div class="text-secondary font-display-lg text-display-lg-mobile md:text-display-lg font-bold">+500</div>
+<div class="font-label-bold text-on-surface-variant uppercase tracking-wider">Clientes</div>
+</div>
+<div class="text-center reveal">
+<div class="text-tertiary font-display-lg text-display-lg-mobile md:text-display-lg font-bold">+50</div>
+<div class="font-label-bold text-on-surface-variant uppercase tracking-wider">Brinquedos</div>
+</div>
+<div class="text-center reveal">
+<div class="text-primary font-display-lg text-display-lg-mobile md:text-display-lg font-bold">+5</div>
+<div class="font-label-bold text-on-surface-variant uppercase tracking-wider">Anos</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-section-gap" id="servicos">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-section-gap">
+<h2 class="font-headline-md text-headline-md-mobile md:text-headline-md text-on-surface mb-stack-md">Soluções Completas para Diversão</h2>
+<div class="w-24 h-1.5 bg-primary-container mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Service Cards with Custom Icons -->
+<div class="glass-card p-8 rounded-lg group hover:translate-y-[-8px] transition-all duration-300 reveal">
+<div class="w-16 h-16 mb-stack-lg bg-primary-fixed rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-on-primary-fixed">castle</span>
+</div>
+<h3 class="font-title-sm text-title-sm mb-stack-sm">Brinquedos Infláveis</h3>
+<p class="text-on-surface-variant">Pula-pulas, escorregadores e circuitos higienizados e seguros para todas as idades.</p>
+</div>
+<div class="glass-card p-8 rounded-lg group hover:translate-y-[-8px] transition-all duration-300 reveal">
+<div class="w-16 h-16 mb-stack-lg bg-secondary-fixed rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-on-secondary-fixed">celebration</span>
+</div>
+<h3 class="font-title-sm text-title-sm mb-stack-sm">Animação de Festas</h3>
+<p class="text-on-surface-variant">Personagens, palhaços e locutores que garantem a energia lá no alto do início ao fim.</p>
+</div>
+<div class="glass-card p-8 rounded-lg group hover:translate-y-[-8px] transition-all duration-300 reveal">
+<div class="w-16 h-16 mb-stack-lg bg-tertiary-container rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-on-tertiary-container">child_care</span>
+</div>
+<h3 class="font-title-sm text-title-sm mb-stack-sm">Recreação Infantil</h3>
+<p class="text-on-surface-variant">Equipe treinada para monitorar brincadeiras pedagógicas e lúdicas com segurança.</p>
+</div>
+<div class="glass-card p-8 rounded-lg group hover:translate-y-[-8px] transition-all duration-300 reveal">
+<div class="w-16 h-16 mb-stack-lg bg-surface-container-high rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-on-surface">school</span>
+</div>
+<h3 class="font-title-sm text-title-sm mb-stack-sm">Eventos Escolares</h3>
+<p class="text-on-surface-variant">Projetos especiais para o dia das crianças, festas juninas e eventos temáticos escolares.</p>
+</div>
+<div class="glass-card p-8 rounded-lg group hover:translate-y-[-8px] transition-all duration-300 reveal">
+<div class="w-16 h-16 mb-stack-lg bg-surface-container-high rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-on-surface">corporate_fare</span>
+</div>
+<h3 class="font-title-sm text-title-sm mb-stack-sm">Eventos Corporativos</h3>
+<p class="text-on-surface-variant">Confraternizações e family days com estrutura profissional e logística impecável.</p>
+</div>
+<div class="glass-card p-8 rounded-lg group hover:translate-y-[-8px] transition-all duration-300 reveal">
+<div class="w-16 h-16 mb-stack-lg bg-surface-container-high rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-on-surface">home_work</span>
+</div>
+<h3 class="font-title-sm text-title-sm mb-stack-sm">Condomínios</h3>
+<p class="text-on-surface-variant">Aproveite as áreas comuns com diversão planejada para os pequenos moradores.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-section-gap bg-surface-container-low" id="galeria">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-stack-lg gap-gutter">
+<div>
+<h2 class="font-headline-md text-headline-md-mobile md:text-headline-md text-on-surface">Nossa Galeria de Alegria</h2>
+<p class="text-on-surface-variant font-body-lg">Confira alguns dos eventos transformados pelo Grande Sorriso.</p>
+</div>
+<button class="text-primary font-label-bold flex items-center gap-2 hover:translate-x-2 transition-transform">
+                    Ver Instagram <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="columns-1 md:columns-3 gap-gutter space-y-gutter">
+<div class="relative group overflow-hidden rounded-lg reveal">
+<img alt="" class="w-full h-auto group-hover:scale-110 transition-transform duration-700" data-alt="A framed fine art photograph displayed in a gallery context, showing a massive multi-colored inflatable slide obstacle course on a sunny lawn. The lighting is crisp and natural, highlighting the architectural details of the inflatable. The atmosphere is sophisticated yet playful, fitting for a premium event rental service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8UURtc5wKUa1zA6AMChnIQmKolSdqfo72Y9E6JCJErj32eaoOrau8yV5cHbz5xNzYwNZNPIP_VxjeGpFy3c4FZSb099bQqzG6b9h6Be2-o7GvSoGAs6n1j1E0ML4H4cSZuz0FDtJTsNRYLdLxjyOmCSK102JMzWU8BjM_wJuI9lFOKbpcGEUhVieZkBKyOuV8Mr45V2KR-qPjiHvTmuOoGwfHHBokr9rNs7r6Q0IyaH26MH6l59KYW-_wrm5cnwjG-PiL0lxB0N0"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">zoom_in</span>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-lg reveal">
+<img alt="" class="w-full h-auto group-hover:scale-110 transition-transform duration-700" data-alt="A joyful outdoor birthday party scene with vibrant balloons, festive table settings, and children playing on a clean, colorful inflatable obstacle course in a well-manicured garden. Soft sunlight filters through the trees, creating a warm, premium celebratory mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuALKWYGIZnp_kbGLwGHI1FwkC9hJhyygHQI--PLCOj1EJ5SE_DT396xKiNBObchaOO0m9LZQgFatVryCol2rmwBWnPGxb76MesbikW3p7-Cm9HQRX2arJ2ZzzcvZWt3fEG2BwOXZoeaoioPY1LTt6kdkGDYkG_Ls1bBXdrSLwm5dI1-pBHH_FDrkhhFlxZ3lMkVrJ1xKToPUK1SEaZQ5BCvWpODBMtIwwVpL77PPJgNd59Hcih_cKOGAofH58k1Lqdl6OU53mYd1e4"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">zoom_in</span>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-lg reveal">
+<img alt="" class="w-full h-auto group-hover:scale-110 transition-transform duration-700" data-alt="Close-up of children's laughter as they participate in a organized recreation session. The background shows professional animators in colorful costumes. The image uses a shallow depth of field and soft, natural lighting to capture the pure emotion of the moment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqx55QFsovIl2ANAH_QCIszLTWtJg_cdjUg-uvRgapLMPxWO0gVW-FKPHXAL1eoiCqneoHWazquSH4Qtz_uIrpMlI-1GCx9ijVfuE_Q-ehtgX1Xt2S_eg5La5Op49yLfjFre23okKb9jEybtle4PfdpAFBeq_38g6zBlrbfkG5ZA24s5trCwxa2R3Il8jGSEL0zlcahH_Loczk6yKcLFRBgjmHJuIAvMOt9P-AwbuPhzVAbbfeQTqRp7rAHQ3zcUs94hVYvpJunFA"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">zoom_in</span>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-lg reveal">
+<img alt="" class="w-full h-auto group-hover:scale-110 transition-transform duration-700" data-alt="High-end corporate family day event featuring a large-scale premium inflatable playground. Professional branding is subtly visible, and the area is safe, organized, and clean. The lighting is bright and cheerful, reflecting a high-quality service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4lphCFmObmTVMUWA2xLbJDVkfUDnC1B9nK9jx9j3PyeLYBxHuCVWbJTnPxFLJRVU53W2fqSHMmzFwLS-aI9umYCI0p48WgKdCiw69E4oG7SVWrpUB9rMAULhZFz_2ZyeJ2hniXQmtNmVauyOrdgwA3d-QBGQ6fCw03l0J-IEGkcV9GbR-HTWWPHUeVakeaK-P2XGYXfEbCe4LtId6UZp4_tJBYt3Pvfjg8s38K6puIRBDbZBy8UWv-lpAcJT8mUBW8leYWoubQ7s"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">zoom_in</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Differentials Checklist -->
+<section class="py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-section-gap items-center">
+<div class="reveal">
+<h2 class="font-headline-md text-headline-md-mobile md:text-headline-md text-on-surface mb-stack-lg">Por que escolher o Grande Sorriso?</h2>
+<div class="space-y-6">
+<div class="flex gap-4 items-start">
+<div class="w-8 h-8 bg-primary-container rounded-full flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div>
+<h4 class="font-title-sm text-title-sm">100% Higienizados</h4>
+<p class="text-on-surface-variant">Brinquedos limpos e desinfetados rigorosamente após cada locação.</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="w-8 h-8 bg-secondary-fixed rounded-full flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed text-sm" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div>
+<h4 class="font-title-sm text-title-sm">Equipe Treinada</h4>
+<p class="text-on-surface-variant">Profissionais capacitados para monitorar a diversão e garantir segurança total.</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="w-8 h-8 bg-tertiary-container rounded-full flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary-container text-sm" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div>
+<h4 class="font-title-sm text-title-sm">Segurança Certificada</h4>
+<p class="text-on-surface-variant">Equipamentos dentro das normas técnicas e manutenção preventiva constante.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-gutter reveal">
+<div class="bg-surface-container p-6 rounded-lg text-center shadow-sm">
+<span class="material-symbols-outlined text-primary text-4xl mb-2">support_agent</span>
+<h5 class="font-label-bold">Atendimento Rápido</h5>
+</div>
+<div class="bg-surface-container p-6 rounded-lg text-center shadow-sm">
+<span class="material-symbols-outlined text-secondary text-4xl mb-2">construction</span>
+<h5 class="font-label-bold">Montagem Profissional</h5>
+</div>
+<div class="bg-surface-container p-6 rounded-lg text-center shadow-sm">
+<span class="material-symbols-outlined text-tertiary text-4xl mb-2">sentiment_very_satisfied</span>
+<h5 class="font-label-bold">Diversão para Todas Idades</h5>
+</div>
+<div class="bg-surface-container p-6 rounded-lg text-center shadow-sm">
+<span class="material-symbols-outlined text-on-surface text-4xl mb-2">event_available</span>
+<h5 class="font-label-bold">Pontualidade</h5>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How it Works Timeline -->
+<section class="py-section-gap bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-section-gap">
+<h2 class="font-headline-md text-headline-md-mobile md:text-headline-md text-on-surface">Simples como uma Brincadeira</h2>
+<p class="text-on-surface-variant">Passo a passo para o sucesso do seu evento</p>
+</div>
+<div class="relative">
+<div class="hidden md:block absolute top-1/2 left-0 w-full h-1 bg-surface-container -translate-y-1/2"></div>
+<div class="grid grid-cols-1 md:grid-cols-5 gap-gutter relative z-10">
+<div class="text-center reveal">
+<div class="w-12 h-12 bg-primary rounded-full text-on-primary flex items-center justify-center font-bold mx-auto mb-4 border-4 border-white shadow-lg">1</div>
+<h4 class="font-title-sm text-title-sm mb-2">Escolha</h4>
+<p class="text-body-md text-on-surface-variant">Selecione seus brinquedos</p>
+</div>
+<div class="text-center reveal" style="transition-delay: 100ms;">
+<div class="w-12 h-12 bg-primary rounded-full text-on-primary flex items-center justify-center font-bold mx-auto mb-4 border-4 border-white shadow-lg">2</div>
+<h4 class="font-title-sm text-title-sm mb-2">Orçamento</h4>
+<p class="text-body-md text-on-surface-variant">Receba uma proposta personalizada</p>
+</div>
+<div class="text-center reveal" style="transition-delay: 200ms;">
+<div class="w-12 h-12 bg-primary rounded-full text-on-primary flex items-center justify-center font-bold mx-auto mb-4 border-4 border-white shadow-lg">3</div>
+<h4 class="font-title-sm text-title-sm mb-2">Reserva</h4>
+<p class="text-body-md text-on-surface-variant">Garantia da data confirmada</p>
+</div>
+<div class="text-center reveal" style="transition-delay: 300ms;">
+<div class="w-12 h-12 bg-primary rounded-full text-on-primary flex items-center justify-center font-bold mx-auto mb-4 border-4 border-white shadow-lg">4</div>
+<h4 class="font-title-sm text-title-sm mb-2">Montagem</h4>
+<p class="text-body-md text-on-surface-variant">Logística e setup por nossa conta</p>
+</div>
+<div class="text-center reveal" style="transition-delay: 400ms;">
+<div class="w-12 h-12 bg-secondary rounded-full text-on-primary flex items-center justify-center font-bold mx-auto mb-4 border-4 border-white shadow-lg">
+<span class="material-symbols-outlined text-sm">stars</span>
+</div>
+<h4 class="font-title-sm text-title-sm mb-2">Sucesso</h4>
+<p class="text-body-md text-on-surface-variant">Aproveite cada momento!</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-section-gap overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<h2 class="font-headline-md text-headline-md-mobile md:text-headline-md text-on-surface text-center mb-section-gap">Quem contratou, aprovou!</h2>
+<div class="flex gap-gutter transition-transform duration-500 ease-in-out cursor-grab active:cursor-grabbing" id="testimonial-carousel">
+<!-- Testimonial Cards -->
+<div class="min-w-[300px] md:min-w-[400px] glass-card p-8 rounded-lg shadow-lg">
+<div class="flex items-center gap-4 mb-4">
+<img alt="Maria Silva" class="w-12 h-12 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-QPb6OTdmoNdp8Lekrt339Ci1GNL7bV2lc9MGv8bIv41MZJiqTYsnayPLRanPTNE9k5Muxw7xjVgaontWxmxrna4JBNVgcLOQbwojMRk944CWNHrlNPE9bIpsII_Kj_fAiCI0JP2RqNohOmYRG48ong5rgYUt0s2QmgDwCVhMimdcSHXuWy4es3j2R1F7ha3snYDBE32WQlrV6UVuhHtmgqh4WiWoyRYyK1HBKLgZ2xMkN9JDzxvVecYjxNLpLu8-2Elklo5rm2U"/>
+<div>
+<div class="font-bold">Maria Silva</div>
+<div class="flex text-yellow-400">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+</div>
+<p class="text-on-surface-variant italic">"Empresa extremamente profissional. Os brinquedos estavam impecáveis e a equipe foi muito atenciosa com as crianças."</p>
+</div>
+<div class="min-w-[300px] md:min-w-[400px] glass-card p-8 rounded-lg shadow-lg">
+<div class="flex items-center gap-4 mb-4">
+<img alt="Ricardo Santos" class="w-12 h-12 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwguVI7CWkq9CRI9XV4aiLa2hBl-Ufx0xsaDkgWKmCNR4wc2rEoO1rVZIvHWnOl-lRGgQhNE-VgueL3eeu0ELth02L0wunKvD6TvQytjEtctylCX_c-7gd2aRFOOqHtQRdIbCGs0q-VSGkJ5GuITVWfXuGycpFI7S72_lDzV-GaQz6Y82ik5jB7OTQ_i2h0f4hB2is3w81ePQUZXeaGE4KZLQcgHxsI0hDODV7pq7if1dYnjOd-z5RqU4nt4Bgs17f-10o9URL8wc"/>
+<div>
+<div class="font-bold">Ricardo Santos</div>
+<div class="flex text-yellow-400">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+</div>
+<p class="text-on-surface-variant italic">"Contratei para o evento da minha empresa e foi um sucesso total. Pontualidade e qualidade dos equipamentos nota 10."</p>
+</div>
+<div class="min-w-[300px] md:min-w-[400px] glass-card p-8 rounded-lg shadow-lg">
+<div class="flex items-center gap-4 mb-4">
+<img alt="Ana Paula" class="w-12 h-12 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfupqM83Bo5grTR0pD3wMYC-jutShJD1Ew5htNx4A7sY_c7oebKEy2-ZJ7e-NwLvzK_ZX32DdK2cJNhx8RyUsYlwq6PHeTDSNqRbTt9mMhPnuetthgCvytSTxRMOgVUtao6WU3aDSQmFye8ssNJVbvPRJQeXVi-v1O35GaVSEWobzalX0u8bNSWidsCuWniYOpYsbfm-iZk09pfyEAv5i2_vK2iogHJ8LiyIPSA9tkPhqN-wXw5JVe0fGlwEvhciRDll_5j16eQGc"/>
+<div>
+<div class="font-bold">Ana Paula</div>
+<div class="flex text-yellow-400">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+</div>
+<p class="text-on-surface-variant italic">"As crianças amaram a recreação! Atividades super criativas que prenderam a atenção de todos. Recomendo muito!"</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Major CTA Section -->
+<section class="py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="bg-primary text-on-primary p-12 md:p-24 rounded-xl text-center relative overflow-hidden reveal">
+<!-- Background decorative element -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-white/20 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -left-24 w-64 h-64 bg-secondary/40 rounded-full blur-3xl"></div>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-stack-lg relative z-10">Seu evento merece a melhor diversão!</h2>
+<p class="font-body-lg text-xl mb-12 relative z-10 opacity-90">Clique no botão abaixo para conversar com nossa equipe e garantir sua reserva hoje mesmo.</p>
+<button class="bg-white text-primary px-12 py-5 rounded-full font-label-bold text-xl hover:scale-110 active:scale-95 transition-all shadow-2xl relative z-10">
+                    Falar com Especialista agora
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-low w-full rounded-t-xl mt-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="space-y-4">
+<div class="font-headline-md text-headline-md text-primary">Grande Sorriso</div>
+<p class="text-on-surface-variant">Trazendo alegria e diversão profissional para todos os tipos de celebração.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">face_nod</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">photo_camera</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-title-sm text-title-sm mb-6 text-primary">Links Rápidos</h4>
+<ul class="space-y-4 text-on-surface-variant">
+<li><a class="hover:text-secondary transition-colors" href="#home">Início</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#servicos">Serviços</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#galeria">Galeria</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Blog da Alegria</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-title-sm text-title-sm mb-6 text-primary">Contato</h4>
+<ul class="space-y-4 text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary">phone</span> (11) 99999-9999</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary">mail</span> contato@grandesorriso.com.br</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary">location_on</span> São Paulo, SP</li>
+</ul>
+</div>
+<div>
+<h4 class="font-title-sm text-title-sm mb-6 text-primary">Newsletter</h4>
+<p class="text-on-surface-variant mb-4">Receba dicas de organização de festas.</p>
+<div class="flex">
+<input class="bg-surface-container border-none rounded-l-full px-4 py-2 w-full focus:ring-2 focus:ring-primary" placeholder="Seu e-mail" type="email"/>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-r-full hover:bg-primary-dark transition-colors">OK</button>
+</div>
+</div>
+</div>
+<div class="text-center py-8 border-t border-surface-container text-on-surface-variant font-body-md">
+            © 2024 Grande Sorriso. All rights reserved.
+        </div>
+</footer>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-8 right-8 z-50 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all" href="#">
+<svg class="w-8 h-8 fill-current" viewbox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.246 2.248 3.484 5.232 3.484 8.412-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.309 1.656zm6.29-4.143c1.589.943 3.259 1.44 5.016 1.441 5.399 0 9.792-4.393 9.795-9.794.002-2.615-1.017-5.074-2.871-6.927s-4.314-2.873-6.927-2.873c-5.399 0-9.791 4.393-9.794 9.794-.001 1.83.504 3.611 1.46 5.158l-1.031 3.766 3.864-.965zm12.738-10.233c-.308-.154-1.822-.9-2.105-1.002-.284-.103-.49-.155-.696.154-.205.308-.797 1.002-.977 1.208-.18.205-.359.231-.667.077-.308-.154-1.299-.479-2.474-1.528-.913-.815-1.529-1.822-1.709-2.13-.18-.308-.02-.475.135-.629.139-.139.308-.359.461-.539.154-.179.205-.308.308-.513.103-.205.051-.385-.026-.539-.077-.154-.696-1.68-.954-2.296-.251-.615-.521-.521-.715-.531-.184-.009-.395-.011-.607-.011s-.555.08-.846.395c-.291.316-1.112 1.087-1.112 2.648 0 1.56 1.137 3.067 1.292 3.273.154.205 2.236 3.415 5.416 4.791.756.328 1.347.523 1.808.67.759.241 1.449.207 1.995.126.608-.091 1.822-.744 2.079-1.463.257-.718.257-1.334.18-1.463-.077-.129-.282-.205-.59-.359z"></path></svg>
+</a>
+<script>
+        // Reveal Animations on Scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Testimonial Carousel Auto-Scroll Logic
+        const carousel = document.getElementById('testimonial-carousel');
+        let isDown = false;
+        let startX;
+        let scrollLeft;
+
+        carousel.addEventListener('mousedown', (e) => {
+            isDown = true;
+            startX = e.pageX - carousel.offsetLeft;
+            scrollLeft = carousel.scrollLeft;
+        });
+        carousel.addEventListener('mouseleave', () => { isDown = false; });
+        carousel.addEventListener('mouseup', () => { isDown = false; });
+        carousel.addEventListener('mousemove', (e) => {
+            if (!isDown) return;
+            e.preventDefault();
+            const x = e.pageX - carousel.offsetLeft;
+            const walk = (x - startX) * 2;
+            carousel.scrollLeft = scrollLeft - walk;
+        });
+
+        // Auto slide
+        setInterval(() => {
+            if (!isDown) {
+                if (carousel.scrollLeft + carousel.offsetWidth >= carousel.scrollWidth) {
+                    carousel.scrollTo({ left: 0, behavior: 'smooth' });
+                } else {
+                    carousel.scrollBy({ left: 400, behavior: 'smooth' });
+                }
+            }
+        }, 5000);
+    </script>
+</body></html>
